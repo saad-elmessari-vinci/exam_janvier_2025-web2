@@ -1,0 +1,33 @@
+######### NORMAL OPERATION  ###########
+
+
+
+@baseUrl = http://localhost:3000
+
+
+
+
+##### Define a request variable nammed user
+###
+# @name user
+POST {{baseUrl}}/auths/login
+Content-Type: application/json
+
+{
+    "username":"user",
+    "password":"user"
+}
+
+
+
+
+###
+POST {{baseUrl}}/tickets
+Content-Type: application/json
+Authorization: {{user.response.body.token}}
+
+{
+    "title":"test2",
+    "description":"test"
+}
+

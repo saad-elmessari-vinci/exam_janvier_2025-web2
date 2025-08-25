@@ -1,0 +1,10 @@
+.footer {
+    text-align: center;
+    padding: 5px;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(16, 241, 16);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+}
